@@ -254,24 +254,7 @@ Image-model outputs remain unverified evidence. Internal reservations require re
 <img src="assets/research-light.svg" width="900" alt="DMA publication record pending. User-supplied authors: Krishna Lokhande and Meet Shah. Exact title, author order, publication status and arXiv URL need confirmation.">
 </picture>
 
-**DMA / publication record pending**
 
-Krishna Lokhande · Meet Shah *(author names supplied; author order pending)*
-
-`TODO: exact paper title` · `TODO: publication status` · `TODO: arXiv URL`
-
-<details>
-<summary>Open items / profile metadata</summary>
-
-- [ ] DMA: exact paper title, author order, publication status and arXiv URL.
-- [ ] Confirm whether LokSetu is the former name of Nitivayu.
-- [ ] Confirm whether NeuroLens maps to NeuroVision AI.
-- [ ] Competitive-programming profile links; verified ratings only if desired.
-- [ ] Optional LinkedIn, Scholar and ORCID links.
-- [ ] Confirm email address and X handle before adding contact links.
-- [ ] Replace DMA's unavailable homepage, if a new deployment exists.
-
-</details>
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
