@@ -45,7 +45,10 @@ def graph():
         out.append(f'<rect x="{x-width/2}" y="{y+24}" width="{width}" height="19" rx="3" fill="var(--bg)"/>')
         out.append(text(x,y+37,name,11.5,"mono",text_anchor="middle"))
     out.append('<circle cx="340" cy="210" r="29" fill="var(--fg)"/>')
-    out.append('<text x="340" y="217" text-anchor="middle" style="fill:var(--bg);font-size:20px;font-weight:600">KL</text>')
+    avatar=(ROOT / 'assets/avatar.data-uri.txt').read_text().strip()
+    out.append('<defs><clipPath id="avatar-clip"><circle cx="340" cy="210" r="28"/></clipPath></defs>')
+    out.append(f'<image x="312" y="182" width="56" height="56" href="{avatar}" clip-path="url(#avatar-clip)" preserveAspectRatio="xMidYMid slice"><title>Krishna Lokhande’s GitHub profile photo</title></image>')
+    out.append('<circle cx="340" cy="210" r="29" fill="none" stroke="var(--fg)" stroke-width="2"/>')
     return "".join(out)
 
 HERO_CSS='''

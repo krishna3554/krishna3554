@@ -35,7 +35,8 @@ def write_asset(name, content):
     ET.fromstring(content)
     if len(content.encode()) >= 1_000_000:
         raise ValueError(f"Asset exceeds 1 MB: {name}")
-    if re.search(r'<script|<foreignObject|(?:href|src)=[\"\'](?:https?:|//|data:)', content, re.I):
+    checked = re.sub(r'href="data:image/jpeg;base64,[A-Za-z0-9+/=]+"', '', content)
+    if re.search(r'<script|<foreignObject|(?:href|src)=[\"\'](?:https?:|//|data:)', checked, re.I):
         raise ValueError(f"Non-self-contained SVG: {name}")
     path = ROOT / "assets" / name
     path.parent.mkdir(parents=True, exist_ok=True)

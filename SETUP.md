@@ -93,6 +93,11 @@ contacts, or paper. Update the matching graph nodes and stack matrix in
 copy and Mermaid diagrams live in `scripts/build_readme.py`. SVGs can also be edited
 directly, but a rebuild overwrites those changes.
 
+The graph center uses your GitHub avatar, embedded as JPEG bytes in each hero SVG
+and clipped to a circle. `assets/avatar.data-uri.txt` is the local source snapshot;
+changing your GitHub avatar does not automatically replace it. Regeneration needs
+no network request. The image is embedded so GitHub's SVG image mode can display it.
+
 `build_readme.py` preserves the latest-work block. After running the activity
 updater, rerun `build_readme.py` to refresh local HTML previews without losing it.
 

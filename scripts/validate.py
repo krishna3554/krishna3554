@@ -23,7 +23,9 @@ def validate():
             assert node.find("{http://www.w3.org/2000/svg}title") is not None,"missing title"
             assert node.find("{http://www.w3.org/2000/svg}desc") is not None,"missing desc"
             assert "prefers-reduced-motion:reduce" in raw,"missing reduced-motion rule"
-            assert not re.search(r'@import|https?://(?!www\.w3\.org/2000/svg)|<image\b|<foreignObject',raw,re.I),"external dependency"
+            assert not re.search(r'@import|https?://(?!www\.w3\.org/2000/svg)|<foreignObject',raw,re.I),"external dependency"
+            for image in node.findall('.//{http://www.w3.org/2000/svg}image'):
+                assert re.fullmatch(r'data:image/jpeg;base64,[A-Za-z0-9+/=]+',image.get('href','')), "image must be embedded JPEG"
             assert 'viewBox="' in raw,"missing scalable viewBox"
             suffix="-light.svg" if path.name.endswith("-dark.svg") else "-dark.svg"
             other=re.sub(r'-(dark|light)\.svg$',suffix,path.name)

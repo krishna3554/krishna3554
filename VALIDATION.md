@@ -13,6 +13,8 @@ not been changed. Deployment-dependent items remain unchecked below.
 - [x] **Self-contained artwork.** No SVG JavaScript, foreignObject, remote image,
   imported font, external URL request or external stylesheet. No glow or shadows.
   The ticker's edge mask is the sole gradient; its visible content uses flat fills.
+  Hero banners include the requested profile photo as an embedded JPEG data URI;
+  this requires no external image request.
 - [x] **README compatibility.** No inline style/script blocks. GitHub's live
   Markdown rendering API preserved all **21 picture blocks**, **44 source tags**,
   image alt text, project links, details blocks, and two Mermaid code blocks.

@@ -50,7 +50,8 @@ def validate_svg(content):
     root=ET.fromstring(content)
     if root.tag!="{http://www.w3.org/2000/svg}svg":raise ValueError("Not an SVG")
     if len(content.encode())>=1_000_000:raise ValueError("SVG exceeds 1 MB")
-    if re.search(r'<script|<foreignObject|(?:href|src)=[\"\'](?:https?:|//|data:)',content,re.I):raise ValueError("SVG contains external/active content")
+    checked=re.sub(r'href="data:image/jpeg;base64,[A-Za-z0-9+/=]+"','',content)
+    if re.search(r'<script|<foreignObject|(?:href|src)=[\"\'](?:https?:|//|data:)',checked,re.I):raise ValueError("SVG contains external/active content")
 
 def commit_files(files):
     """Validate the whole batch before replacing files, with rollback on write error."""
