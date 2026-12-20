@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="592" height="252" viewBox="0 0 592 252" role="img" aria-labelledby="title desc">
+<title id="title">DMA — Persistent, scoped, explainable typed memory for long-running agents.</title><desc id="desc">Persistent, scoped, explainable typed memory for long-running agents. Stack: Python, FastAPI, Pydantic, SQLite, MCP, LangGraph adapter. Animation is illustrative, not measured data. </desc>
+<style>:root{--bg:#0E0F0D;--card:#161814;--line:#262922;--fg:#ECEAE3;--dim:#8D8F86;--ac:#FF6B3D;--actext:#FF6B3D;--onac:#0E0F0D}
+text{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:var(--fg)}
+.mono{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace;letter-spacing:.035em}
+.dim{fill:var(--dim)}.accent{fill:var(--actext)}.line{stroke:var(--line);fill:none}.signal{stroke:var(--ac);fill:none}
+.still{display:none}
+
+.rank-a{animation:rankA 10s cubic-bezier(.65,0,.35,1) infinite}.rank-b{animation:rankB 10s cubic-bezier(.65,0,.35,1) infinite}.rank-c{animation:rankC 10s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes rankA{0%,16%,90%,100%{transform:translateY(0)}35%,72%{transform:translateY(22px)}}
+@keyframes rankB{0%,16%,90%,100%{transform:translateY(0)}35%,72%{transform:translateY(22px)}}
+@keyframes rankC{0%,16%,90%,100%{transform:translateY(0)}35%,72%{transform:translateY(-44px)}}
+.scan{animation:scan 6s cubic-bezier(.65,0,.35,1) infinite alternate}.lesion{transform-box:fill-box;transform-origin:center;animation:lesion 5s ease-in-out infinite}
+@keyframes scan{to{transform:translateY(77px)}}@keyframes lesion{50%{transform:scale(1.22);opacity:.45}}
+.route{stroke-dasharray:300;stroke-dashoffset:300;animation:route 8s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes route{0%,10%,100%{stroke-dashoffset:300}65%,88%{stroke-dashoffset:0}}
+.stage{animation:stage 6s cubic-bezier(.65,0,.35,1) infinite;opacity:.35}
+@keyframes stage{0%,100%{opacity:.35}12%,26%{opacity:1}}
+.queue-a{animation:queueA 9s cubic-bezier(.65,0,.35,1) infinite}.queue-b{animation:queueB 9s cubic-bezier(.65,0,.35,1) infinite}.queue-c{animation:queueC 9s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes queueA{0%,15%,93%,100%{transform:translateY(0)}38%,73%{transform:translateY(44px)}}
+@keyframes queueB{0%,15%,93%,100%{transform:translateY(0)}38%,73%{transform:translateY(-22px)}}
+@keyframes queueC{0%,15%,93%,100%{transform:translateY(0)}38%,73%{transform:translateY(-22px)}}
+@media(prefers-reduced-motion:reduce){.route{stroke-dashoffset:0}.stage{opacity:1}}
+
+.queue-routine{animation:qRoutine 9s cubic-bezier(.65,0,.35,1) infinite}.queue-priority{animation:qPriority 9s cubic-bezier(.65,0,.35,1) infinite}.queue-urgent{animation:qUrgent 9s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes qRoutine{0%,15%,93%,100%{transform:translateY(0)}38%,73%{transform:translateY(22px)}}
+@keyframes qPriority{0%,15%,93%,100%{transform:translateY(0)}38%,73%{transform:translateY(22px)}}
+@keyframes qUrgent{0%,15%,93%,100%{transform:translateY(0)}38%,73%{transform:translateY(-44px)}}
+@media(prefers-reduced-motion:reduce){.rank-a,.rank-b,.queue-routine,.queue-priority{transform:translateY(22px)}.rank-c,.queue-urgent{transform:translateY(-44px)}}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.motion{display:none!important}.still{display:inline!important}.role{opacity:0!important;transform:none!important}.role.first{opacity:1!important}}
+</style>
+<rect width="592" height="252" rx="14" fill="var(--card)"/>
+<rect x=".5" y=".5" width="591" height="251" rx="14" class="line"/><text x="20" y="27" font-size="9" class="mono dim" >01 / MEMORY SERVICE</text><text x="572" y="28" font-size="16" class="accent" text-anchor="end">↗</text><text x="20" y="58" font-size="25" class="" font-weight="500" letter-spacing="-.5">DMA</text><text x="20" y="82" font-size="13" class="dim" >Persistent, scoped, explainable typed memory for long-running agents.</text><g transform="translate(20 111)"><text x="0" y="0" font-size="9" class="mono dim" >RECALL / RANKED MEMORY</text><rect x="0" y="14" width="552" height="13" rx="3" fill="var(--line)"/><rect x="0" y="36" width="552" height="13" rx="3" fill="var(--line)"/><rect x="0" y="58" width="552" height="13" rx="3" fill="var(--line)"/><g class="rank-a"><rect x="0" y="14" width="231.8" height="13" rx="3" fill="var(--dim)"/></g><g class="rank-b"><rect x="0" y="36" width="331.2" height="13" rx="3" fill="var(--fg)"/></g><g class="rank-c"><rect x="0" y="58" width="430.6" height="13" rx="3" fill="var(--ac)"/></g><text x="552" y="95" font-size="9" class="mono dim" text-anchor="end">typed · scoped · explainable</text></g><text x="20" y="229" font-size="9" class="mono dim" >PYTHON / FASTAPI / PYDANTIC / SQLITE / MCP / LANGGRAPH ADAPTER</text>
+</svg>

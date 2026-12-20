@@ -1,0 +1,40 @@
+{
+  "fetched_at": "2026-12-20",
+  "latest": [
+    {
+      "repo": "GeoReasoner",
+      "sha": "5e7bbe832977afb7b97af36e50c02f93ef4029c0",
+      "date": "2026-12-11T16:42:38Z",
+      "message": "docs: add project report and UI screenshots",
+      "url": "https://github.com/krishna3554/GeoReasoner/commit/5e7bbe832977afb7b97af36e50c02f93ef4029c0"
+    },
+    {
+      "repo": "Medqueue",
+      "sha": "3fe5a9752484deb969279be36a849f39b97f0392",
+      "date": "2026-10-27T04:27:21Z",
+      "message": "Merge pull request #6 from krishna3554/phase-4-multilingual-intake",
+      "url": "https://github.com/krishna3554/Medqueue/commit/3fe5a9752484deb969279be36a849f39b97f0392"
+    },
+    {
+      "repo": "DMA",
+      "sha": "1abecede394c599ad72747568217dade8ef6cb82",
+      "date": "2026-10-03T05:42:23Z",
+      "message": "Merge fix/deterministic-ranking-and-honest-gate: deterministic FTS ranking and honest benchmark gate",
+      "url": "https://github.com/krishna3554/DMA/commit/1abecede394c599ad72747568217dade8ef6cb82"
+    },
+    {
+      "repo": "Neurovision-AI",
+      "sha": "dfe6a4f62244bd4f307771bdc4bb5ecec5c32a6b",
+      "date": "2026-09-21T16:57:42Z",
+      "message": "Phase 7: verify \u2014 fix mesh edge cases (full/empty masks), fix normalizer test; all 16 tests pass",
+      "url": "https://github.com/krishna3554/Neurovision-AI/commit/dfe6a4f62244bd4f307771bdc4bb5ecec5c32a6b"
+    },
+    {
+      "repo": "Nitivayu-beta",
+      "sha": "2e0841b58edb46ce5632842f0b19128fb6a16c1e",
+      "date": "2026-09-11T17:42:16Z",
+      "message": "Merge pull request #19 from krishna3554/docs/update-readme",
+      "url": "https://github.com/krishna3554/Nitivayu-beta/commit/2e0841b58edb46ce5632842f0b19128fb6a16c1e"
+    }
+  ]
+}

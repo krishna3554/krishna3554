@@ -1,0 +1,45 @@
+name: Update profile stats
+
+on:
+  schedule:
+    - cron: '21 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# All three writers share this lock to avoid overwriting one another.
+concurrency:
+  group: profile-asset-writers
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6, verified 2026-12-20
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+      - name: Generate stats assets
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_READ_TOKEN || github.token }}
+        run: python3 scripts/update_profile.py stats
+      - name: Validate assets
+        run: python3 scripts/validate.py
+      - name: Commit successful update
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets data README.md
+          if git diff --cached --quiet; then
+            echo "No generated changes."
+            exit 0
+          fi
+          git commit -m "chore(profile): refresh stats"
+          git pull --rebase origin "$DEFAULT_BRANCH"
+          git push origin "HEAD:$DEFAULT_BRANCH"

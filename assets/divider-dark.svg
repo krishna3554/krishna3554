@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="12" viewBox="0 0 900 12" role="img" aria-labelledby="title desc">
+<title id="title">Section divider</title><desc id="desc">A decorative horizontal rule.</desc>
+<style>:root{--bg:#0E0F0D;--card:#161814;--line:#262922;--fg:#ECEAE3;--dim:#8D8F86;--ac:#FF6B3D;--actext:#FF6B3D;--onac:#0E0F0D}
+text{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:var(--fg)}
+.mono{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace;letter-spacing:.035em}
+.dim{fill:var(--dim)}.accent{fill:var(--actext)}.line{stroke:var(--line);fill:none}.signal{stroke:var(--ac);fill:none}
+.still{display:none}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.motion{display:none!important}.still{display:inline!important}.role{opacity:0!important;transform:none!important}.role.first{opacity:1!important}}
+</style>
+<rect width="900" height="12" rx="14" fill="var(--bg)"/>
+<path d="M0 6H900" class="line"/><path d="M0 6H28" class="signal"/>
+</svg>

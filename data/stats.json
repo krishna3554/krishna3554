@@ -1,0 +1,32 @@
+{
+  "fetched_at": "2026-12-20 14:31 UTC",
+  "scope": "public non-fork unarchived repositories",
+  "repository_count": 17,
+  "language_bytes": {
+    "Python": 47817353,
+    "Shell": 269808,
+    "Makefile": 3153,
+    "Dockerfile": 24214,
+    "JavaScript": 1799853,
+    "CSS": 179701,
+    "HTML": 139515,
+    "Dart": 223083,
+    "C++": 27475,
+    "CMake": 19724,
+    "Swift": 2036,
+    "C": 1488,
+    "Kotlin": 124,
+    "Objective-C": 38,
+    "TypeScript": 7594771,
+    "TeX": 434546,
+    "PowerShell": 165255,
+    "BibTeX Style": 156486,
+    "Rust": 121187,
+    "Nix": 102209,
+    "MDX": 18526,
+    "Go Template": 2740,
+    "Ruby": 1585,
+    "Batchfile": 9840,
+    "Mako": 704
+  }
+}

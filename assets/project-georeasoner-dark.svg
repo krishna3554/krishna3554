@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="288" viewBox="0 0 288 288" role="img" aria-labelledby="title desc">
+<title id="title">GeoReasoner — Incident reports and geospatial evidence into reviewable response plans.</title><desc id="desc">Incident reports and geospatial evidence into reviewable response plans. Stack: React, Express, PostgreSQL, FastAPI, PyTorch, NetworkX, OR-Tools. Animation is illustrative, not measured data. </desc>
+<style>:root{--bg:#0E0F0D;--card:#161814;--line:#262922;--fg:#ECEAE3;--dim:#8D8F86;--ac:#FF6B3D;--actext:#FF6B3D;--onac:#0E0F0D}
+text{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:var(--fg)}
+.mono{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace;letter-spacing:.035em}
+.dim{fill:var(--dim)}.accent{fill:var(--actext)}.line{stroke:var(--line);fill:none}.signal{stroke:var(--ac);fill:none}
+.still{display:none}
+
+.rank-a{animation:rankA 10s cubic-bezier(.65,0,.35,1) infinite}.rank-b{animation:rankB 10s cubic-bezier(.65,0,.35,1) infinite}.rank-c{animation:rankC 10s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes rankA{0%,16%,90%,100%{transform:translateY(0)}35%,72%{transform:translateY(22px)}}
+@keyframes rankB{0%,16%,90%,100%{transform:translateY(0)}35%,72%{transform:translateY(22px)}}
+@keyframes rankC{0%,16%,90%,100%{transform:translateY(0)}35%,72%{transform:translateY(-44px)}}
+.scan{animation:scan 6s cubic-bezier(.65,0,.35,1) infinite alternate}.lesion{transform-box:fill-box;transform-origin:center;animation:lesion 5s ease-in-out infinite}
+@keyframes scan{to{transform:translateY(77px)}}@keyframes lesion{50%{transform:scale(1.22);opacity:.45}}
+.route{stroke-dasharray:300;stroke-dashoffset:300;animation:route 8s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes route{0%,10%,100%{stroke-dashoffset:300}65%,88%{stroke-dashoffset:0}}
+.stage{animation:stage 6s cubic-bezier(.65,0,.35,1) infinite;opacity:.35}
+@keyframes stage{0%,100%{opacity:.35}12%,26%{opacity:1}}
+.queue-a{animation:queueA 9s cubic-bezier(.65,0,.35,1) infinite}.queue-b{animation:queueB 9s cubic-bezier(.65,0,.35,1) infinite}.queue-c{animation:queueC 9s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes queueA{0%,15%,93%,100%{transform:translateY(0)}38%,73%{transform:translateY(44px)}}
+@keyframes queueB{0%,15%,93%,100%{transform:translateY(0)}38%,73%{transform:translateY(-22px)}}
+@keyframes queueC{0%,15%,93%,100%{transform:translateY(0)}38%,73%{transform:translateY(-22px)}}
+@media(prefers-reduced-motion:reduce){.route{stroke-dashoffset:0}.stage{opacity:1}}
+
+.queue-routine{animation:qRoutine 9s cubic-bezier(.65,0,.35,1) infinite}.queue-priority{animation:qPriority 9s cubic-bezier(.65,0,.35,1) infinite}.queue-urgent{animation:qUrgent 9s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes qRoutine{0%,15%,93%,100%{transform:translateY(0)}38%,73%{transform:translateY(22px)}}
+@keyframes qPriority{0%,15%,93%,100%{transform:translateY(0)}38%,73%{transform:translateY(22px)}}
+@keyframes qUrgent{0%,15%,93%,100%{transform:translateY(0)}38%,73%{transform:translateY(-44px)}}
+@media(prefers-reduced-motion:reduce){.rank-a,.rank-b,.queue-routine,.queue-priority{transform:translateY(22px)}.rank-c,.queue-urgent{transform:translateY(-44px)}}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.motion{display:none!important}.still{display:inline!important}.role{opacity:0!important;transform:none!important}.role.first{opacity:1!important}}
+</style>
+<rect width="288" height="288" rx="14" fill="var(--card)"/>
+<rect x=".5" y=".5" width="287" height="287" rx="14" class="line"/><text x="20" y="27" font-size="9" class="mono dim" >03 / APPLIED SYSTEM</text><text x="268" y="28" font-size="16" class="accent" text-anchor="end">↗</text><text x="20" y="58" font-size="21" class="" font-weight="500" letter-spacing="-.5">GeoReasoner</text><text x="20" y="82" font-size="13" class="dim" >Incident reports and geospatial</text><text x="20" y="101" font-size="13" class="dim" >evidence into reviewable</text><text x="20" y="120" font-size="13" class="dim" >response plans.</text><g transform="translate(20 142)"><path d="M0 12H260 M0 44H260 M0 76H260 M25 0V95 M75 0V95 M125 0V95 M175 0V95 M225 0V95" class="line" opacity=".6"/><path d="M12 75 C50 75 48 25 90 32 S178 76 236 14" stroke="var(--dim)" fill="none"/><path d="M12 75 C50 75 48 25 90 32 S178 76 236 14" class="signal route" stroke-width="2" pathLength="300"/><g class="motion"><circle r="3" fill="var(--fg)" opacity="0">
+<animateMotion path="M12 75 C50 75 48 25 90 32 S178 76 236 14" dur="8s" begin="0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keyPoints="0;1" keySplines=".65 0 .35 1"/>
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+</circle></g><circle cx="12" cy="75" r="4" fill="var(--fg)"/><circle cx="236" cy="14" r="9" fill="var(--card)" stroke="var(--ac)"/><path d="M232 14H240 M236 10V18" stroke="var(--ac)"/></g><text x="20" y="257" font-size="8.8" class="mono dim" >REACT / EXPRESS / POSTGRESQL / FASTAPI /</text><text x="20" y="271" font-size="8.8" class="mono dim" >PYTORCH / NETWORKX / OR-TOOLS</text>
+</svg>

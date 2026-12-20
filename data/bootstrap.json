@@ -1,0 +1,411 @@
+{
+  "fetched_at": "2026-12-20",
+  "source": "GitHub REST API via connected GitHub tools; public repositories only",
+  "repos": [
+    {
+      "name": "DMA",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-10-03T05:45:24Z",
+      "html_url": "https://github.com/krishna3554/DMA",
+      "language": "Python"
+    },
+    {
+      "name": "wlasl-to-word",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-03-08T17:52:59Z",
+      "html_url": "https://github.com/krishna3554/wlasl-to-word",
+      "language": null
+    },
+    {
+      "name": "WLASL-to-Word-Real-Time-ASL-Recognition",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-09-22T11:39:38Z",
+      "html_url": "https://github.com/krishna3554/WLASL-to-Word-Real-Time-ASL-Recognition",
+      "language": null
+    },
+    {
+      "name": "krishna3554",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-10-27T04:28:37Z",
+      "html_url": "https://github.com/krishna3554/krishna3554",
+      "language": null
+    },
+    {
+      "name": "voicebox",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-07-10T07:08:59Z",
+      "html_url": "https://github.com/krishna3554/voicebox",
+      "language": null
+    },
+    {
+      "name": "autokey",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-03-07T19:24:30Z",
+      "html_url": "https://github.com/krishna3554/autokey",
+      "language": null
+    },
+    {
+      "name": "seatsurfing",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-09-19T16:49:26Z",
+      "html_url": "https://github.com/krishna3554/seatsurfing",
+      "language": null
+    },
+    {
+      "name": "claw-code",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-03-31T15:45:31Z",
+      "html_url": "https://github.com/krishna3554/claw-code",
+      "language": null
+    },
+    {
+      "name": "Research-paper-assistant",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-08-12T18:01:13Z",
+      "html_url": "https://github.com/krishna3554/Research-paper-assistant",
+      "language": "JavaScript"
+    },
+    {
+      "name": "haystack",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-08-14T18:46:16Z",
+      "html_url": "https://github.com/krishna3554/haystack",
+      "language": null
+    },
+    {
+      "name": "pgmoneta",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-08-24T12:17:21Z",
+      "html_url": "https://github.com/krishna3554/pgmoneta",
+      "language": null
+    },
+    {
+      "name": "Jobfinder",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-10-11T18:13:22Z",
+      "html_url": "https://github.com/krishna3554/Jobfinder",
+      "language": "Python"
+    },
+    {
+      "name": "List-management-program-Cpp",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2025-06-18T10:10:35Z",
+      "html_url": "https://github.com/krishna3554/List-management-program-Cpp",
+      "language": "C++"
+    },
+    {
+      "name": "devsynth-generator",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-08-18T18:15:57Z",
+      "html_url": "https://github.com/krishna3554/devsynth-generator",
+      "language": "Python"
+    },
+    {
+      "name": "hermes-agent",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-11-13T09:46:16Z",
+      "html_url": "https://github.com/krishna3554/hermes-agent",
+      "language": null
+    },
+    {
+      "name": "WLASL-Recognition-and-Translation",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2024-05-06T04:54:28Z",
+      "html_url": "https://github.com/krishna3554/WLASL-Recognition-and-Translation",
+      "language": null
+    },
+    {
+      "name": "rustc-dev-guide",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-07-04T09:27:13Z",
+      "html_url": "https://github.com/krishna3554/rustc-dev-guide",
+      "language": null
+    },
+    {
+      "name": "compose-lint",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-08-23T09:43:27Z",
+      "html_url": "https://github.com/krishna3554/compose-lint",
+      "language": null
+    },
+    {
+      "name": "hermes-webui",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-08-22T18:33:05Z",
+      "html_url": "https://github.com/krishna3554/hermes-webui",
+      "language": null
+    },
+    {
+      "name": "Fake-Profile-Detector-For-Instagram",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-02-07T11:46:45Z",
+      "html_url": "https://github.com/krishna3554/Fake-Profile-Detector-For-Instagram",
+      "language": "JavaScript"
+    },
+    {
+      "name": "logfire",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-09-07T10:12:26Z",
+      "html_url": "https://github.com/krishna3554/logfire",
+      "language": null
+    },
+    {
+      "name": "cloud-custodian",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-08-23T09:21:59Z",
+      "html_url": "https://github.com/krishna3554/cloud-custodian",
+      "language": null
+    },
+    {
+      "name": "reference",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-07-09T16:51:24Z",
+      "html_url": "https://github.com/krishna3554/reference",
+      "language": null
+    },
+    {
+      "name": "gomodjail",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-08-25T11:43:59Z",
+      "html_url": "https://github.com/krishna3554/gomodjail",
+      "language": null
+    },
+    {
+      "name": "Techmasala",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2025-06-04T16:55:32Z",
+      "html_url": "https://github.com/krishna3554/Techmasala",
+      "language": "HTML"
+    },
+    {
+      "name": "Margadarshak",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-11-03T10:42:40Z",
+      "html_url": "https://github.com/krishna3554/Margadarshak",
+      "language": null
+    },
+    {
+      "name": "OmniRoute",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-08-20T14:29:49Z",
+      "html_url": "https://github.com/krishna3554/OmniRoute",
+      "language": null
+    },
+    {
+      "name": "llm4s",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-07-22T06:53:32Z",
+      "html_url": "https://github.com/krishna3554/llm4s",
+      "language": null
+    },
+    {
+      "name": "smallrye-mutiny",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-08-24T11:43:55Z",
+      "html_url": "https://github.com/krishna3554/smallrye-mutiny",
+      "language": null
+    },
+    {
+      "name": "Saypoint",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-08T08:53:37Z",
+      "html_url": "https://github.com/krishna3554/Saypoint",
+      "language": null
+    },
+    {
+      "name": "EGC",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-06-22T06:03:53Z",
+      "html_url": "https://github.com/krishna3554/EGC",
+      "language": null
+    },
+    {
+      "name": "Bugfinder",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-09-16T18:57:21Z",
+      "html_url": "https://github.com/krishna3554/Bugfinder",
+      "language": "Python"
+    },
+    {
+      "name": "Nitivayu-beta",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-01T17:28:27Z",
+      "html_url": "https://github.com/krishna3554/Nitivayu-beta",
+      "language": "Python"
+    },
+    {
+      "name": "prime-agent",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-08-10T17:57:21Z",
+      "html_url": "https://github.com/krishna3554/prime-agent",
+      "language": "TypeScript"
+    },
+    {
+      "name": "Medqueue",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-10-27T04:27:22Z",
+      "html_url": "https://github.com/krishna3554/Medqueue",
+      "language": "Python"
+    },
+    {
+      "name": "arbiter-contract",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-10-16T17:04:11Z",
+      "html_url": "https://github.com/krishna3554/arbiter-contract",
+      "language": null
+    },
+    {
+      "name": "deer-flow",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-11-05T13:40:33Z",
+      "html_url": "https://github.com/krishna3554/deer-flow",
+      "language": null
+    },
+    {
+      "name": "cobra",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-07-11T00:43:07Z",
+      "html_url": "https://github.com/krishna3554/cobra",
+      "language": null
+    },
+    {
+      "name": "Neurovision-AI",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-09-21T16:57:45Z",
+      "html_url": "https://github.com/krishna3554/Neurovision-AI",
+      "language": "Python"
+    },
+    {
+      "name": "GPS_Camera",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-08-07T18:03:42Z",
+      "html_url": "https://github.com/krishna3554/GPS_Camera",
+      "language": "Dart"
+    },
+    {
+      "name": "stellar-cross-border-payments-sdk",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-10-16T17:16:50Z",
+      "html_url": "https://github.com/krishna3554/stellar-cross-border-payments-sdk",
+      "language": null
+    },
+    {
+      "name": "GeoReasoner",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-11T16:42:41Z",
+      "html_url": "https://github.com/krishna3554/GeoReasoner",
+      "language": "JavaScript"
+    },
+    {
+      "name": "cs-video-courses",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-03-27T17:43:39Z",
+      "html_url": "https://github.com/krishna3554/cs-video-courses",
+      "language": null
+    },
+    {
+      "name": "DocsGPT",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-07-25T13:18:56Z",
+      "html_url": "https://github.com/krishna3554/DocsGPT",
+      "language": null
+    },
+    {
+      "name": "My_hermes_setup",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-10-26T05:54:06Z",
+      "html_url": "https://github.com/krishna3554/My_hermes_setup",
+      "language": "Python"
+    },
+    {
+      "name": "notebooklm-py",
+      "fork": true,
+      "archived": false,
+      "pushed_at": "2026-06-29T18:16:18Z",
+      "html_url": "https://github.com/krishna3554/notebooklm-py",
+      "language": null
+    }
+  ],
+  "latest": [
+    {
+      "repo": "GeoReasoner",
+      "sha": "5e7bbe832977afb7b97af36e50c02f93ef4029c0",
+      "date": "2026-12-11T16:42:38Z",
+      "message": "docs: add project report and UI screenshots",
+      "url": "https://github.com/krishna3554/GeoReasoner/commit/5e7bbe832977afb7b97af36e50c02f93ef4029c0"
+    },
+    {
+      "repo": "Medqueue",
+      "sha": "3fe5a9752484deb969279be36a849f39b97f0392",
+      "date": "2026-10-27T04:27:21Z",
+      "message": "Merge pull request #6 from krishna3554/phase-4-multilingual-intake",
+      "url": "https://github.com/krishna3554/Medqueue/commit/3fe5a9752484deb969279be36a849f39b97f0392"
+    },
+    {
+      "repo": "DMA",
+      "sha": "1abecede394c599ad72747568217dade8ef6cb82",
+      "date": "2026-10-03T05:42:23Z",
+      "message": "Merge fix/deterministic-ranking-and-honest-gate: deterministic FTS ranking and honest benchmark gate",
+      "url": "https://github.com/krishna3554/DMA/commit/1abecede394c599ad72747568217dade8ef6cb82"
+    },
+    {
+      "repo": "Neurovision-AI",
+      "sha": "dfe6a4f62244bd4f307771bdc4bb5ecec5c32a6b",
+      "date": "2026-09-21T16:57:42Z",
+      "message": "Phase 7: verify — fix mesh edge cases (full/empty masks), fix normalizer test; all 16 tests pass",
+      "url": "https://github.com/krishna3554/Neurovision-AI/commit/dfe6a4f62244bd4f307771bdc4bb5ecec5c32a6b"
+    },
+    {
+      "repo": "Nitivayu-beta",
+      "sha": "2e0841b58edb46ce5632842f0b19128fb6a16c1e",
+      "date": "2026-09-11T17:42:16Z",
+      "message": "Merge pull request #19 from krishna3554/docs/update-readme",
+      "url": "https://github.com/krishna3554/Nitivayu-beta/commit/2e0841b58edb46ce5632842f0b19128fb6a16c1e"
+    }
+  ]
+}

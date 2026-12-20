@@ -1,0 +1,17 @@
+{
+  "username": "krishna3554",
+  "name": "Krishna Lokhande",
+  "location": "Pune, IN",
+  "education": "B.Tech IT · VIT Pune",
+  "focus": "Currently writing DMA, v2 retrieval",
+  "tagline": "In abundance of intelligence, extracting real value.",
+  "projects": [
+    {"slug":"DMA","name":"DMA","problem":"Persistent, scoped, explainable typed memory for long-running agents.","stack":["Python","FastAPI","Pydantic","SQLite","MCP","LangGraph adapter"]},
+    {"slug":"Neurovision-AI","name":"NeuroVision AI","problem":"MRI lesion segmentation with grounded explanations.","stack":["Python","MONAI","FastAPI","Next.js"],"note":"Research prototype · accuracy figures are targets"},
+    {"slug":"GeoReasoner","name":"GeoReasoner","problem":"Incident reports and geospatial evidence into reviewable response plans.","stack":["React","Express","PostgreSQL","FastAPI","PyTorch","NetworkX","OR-Tools"]},
+    {"slug":"Nitivayu-beta","name":"Nitivayu","problem":"Multilingual civic grievances into accountable workflows.","stack":["FastAPI","Temporal","PostgreSQL/pgvector","Redis","React","Docker"]},
+    {"slug":"Medqueue","name":"MedQueueAI","problem":"Explainable urgency-aware OPD queue ordering with human overrides.","stack":["FastAPI","React","XGBoost","SHAP","SimPy"],"note":"Research prototype · synthetic-data evidence"}
+  ],
+  "contact": {"email":null,"x":null},
+  "paper": {"title":null,"authors":["Krishna Lokhande","Meet Shah"],"status":null,"url":null}
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="46" viewBox="0 0 900 46" role="img" aria-labelledby="title desc">
+<title id="title">Technology</title><desc id="desc">Section 04: Technology</desc>
+<style>:root{--bg:#0E0F0D;--card:#161814;--line:#262922;--fg:#ECEAE3;--dim:#8D8F86;--ac:#FF6B3D;--actext:#FF6B3D;--onac:#0E0F0D}
+text{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:var(--fg)}
+.mono{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace;letter-spacing:.035em}
+.dim{fill:var(--dim)}.accent{fill:var(--actext)}.line{stroke:var(--line);fill:none}.signal{stroke:var(--ac);fill:none}
+.still{display:none}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.motion{display:none!important}.still{display:inline!important}.role{opacity:0!important;transform:none!important}.role.first{opacity:1!important}}
+</style>
+<rect width="900" height="46" rx="14" fill="var(--bg)"/>
+<text x="3" y="27" font-size="10" class="mono accent" >04</text><text x="38" y="28" font-size="17" class="" font-weight="500">Technology</text><path d="M290 22H897" class="line"/>
+</svg>

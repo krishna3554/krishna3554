@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-labelledby="title desc">
+<title id="title">DMA research — metadata pending</title><desc id="desc">User-supplied authors: Krishna Lokhande and Meet Shah. Exact title, author order, publication status and arXiv URL require confirmation.</desc>
+<style>:root{--bg:#0E0F0D;--card:#161814;--line:#262922;--fg:#ECEAE3;--dim:#8D8F86;--ac:#FF6B3D;--actext:#FF6B3D;--onac:#0E0F0D}
+text{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:var(--fg)}
+.mono{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace;letter-spacing:.035em}
+.dim{fill:var(--dim)}.accent{fill:var(--actext)}.line{stroke:var(--line);fill:none}.signal{stroke:var(--ac);fill:none}
+.still{display:none}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.motion{display:none!important}.still{display:inline!important}.role{opacity:0!important;transform:none!important}.role.first{opacity:1!important}}
+</style>
+<rect width="900" height="150" rx="14" fill="var(--bg)"/>
+<rect x=".5" y=".5" width="899" height="149" rx="14" fill="var(--card)" stroke="var(--line)"/><text x="22" y="28" font-size="10" class="mono dim" >RESEARCH / AGENT MEMORY</text><text x="22" y="63" font-size="23" class="" font-weight="500" letter-spacing="-.4">DMA — paper metadata pending</text><text x="22" y="91" font-size="13" class="" >Krishna Lokhande · Meet Shah</text><text x="22" y="122" font-size="11" class="mono dim" >TODO / exact title · author order · status · arXiv URL</text><rect x="713" y="22" width="165" height="25" rx="12.5" fill="var(--bg)" stroke="var(--line)"/><text x="795" y="39" font-size="10" class="mono accent" text-anchor="middle">LINK PENDING</text>
+</svg>

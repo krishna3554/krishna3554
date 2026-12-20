@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="288" viewBox="0 0 288 288" role="img" aria-labelledby="title desc">
+<title id="title">Nitivayu — Multilingual civic grievances into accountable workflows.</title><desc id="desc">Multilingual civic grievances into accountable workflows. Stack: FastAPI, Temporal, PostgreSQL/pgvector, Redis, React, Docker. Animation is illustrative, not measured data. </desc>
+<style>:root{--bg:#0E0F0D;--card:#161814;--line:#262922;--fg:#ECEAE3;--dim:#8D8F86;--ac:#FF6B3D;--actext:#FF6B3D;--onac:#0E0F0D}
+text{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:var(--fg)}
+.mono{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace;letter-spacing:.035em}
+.dim{fill:var(--dim)}.accent{fill:var(--actext)}.line{stroke:var(--line);fill:none}.signal{stroke:var(--ac);fill:none}
+.still{display:none}
+
+.rank-a{animation:rankA 10s cubic-bezier(.65,0,.35,1) infinite}.rank-b{animation:rankB 10s cubic-bezier(.65,0,.35,1) infinite}.rank-c{animation:rankC 10s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes rankA{0%,16%,90%,100%{transform:translateY(0)}35%,72%{transform:translateY(22px)}}
+@keyframes rankB{0%,16%,90%,100%{transform:translateY(0)}35%,72%{transform:translateY(22px)}}
+@keyframes rankC{0%,16%,90%,100%{transform:translateY(0)}35%,72%{transform:translateY(-44px)}}
+.scan{animation:scan 6s cubic-bezier(.65,0,.35,1) infinite alternate}.lesion{transform-box:fill-box;transform-origin:center;animation:lesion 5s ease-in-out infinite}
+@keyframes scan{to{transform:translateY(77px)}}@keyframes lesion{50%{transform:scale(1.22);opacity:.45}}
+.route{stroke-dasharray:300;stroke-dashoffset:300;animation:route 8s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes route{0%,10%,100%{stroke-dashoffset:300}65%,88%{stroke-dashoffset:0}}
+.stage{animation:stage 6s cubic-bezier(.65,0,.35,1) infinite;opacity:.35}
+@keyframes stage{0%,100%{opacity:.35}12%,26%{opacity:1}}
+.queue-a{animation:queueA 9s cubic-bezier(.65,0,.35,1) infinite}.queue-b{animation:queueB 9s cubic-bezier(.65,0,.35,1) infinite}.queue-c{animation:queueC 9s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes queueA{0%,15%,93%,100%{transform:translateY(0)}38%,73%{transform:translateY(44px)}}
+@keyframes queueB{0%,15%,93%,100%{transform:translateY(0)}38%,73%{transform:translateY(-22px)}}
+@keyframes queueC{0%,15%,93%,100%{transform:translateY(0)}38%,73%{transform:translateY(-22px)}}
+@media(prefers-reduced-motion:reduce){.route{stroke-dashoffset:0}.stage{opacity:1}}
+
+.queue-routine{animation:qRoutine 9s cubic-bezier(.65,0,.35,1) infinite}.queue-priority{animation:qPriority 9s cubic-bezier(.65,0,.35,1) infinite}.queue-urgent{animation:qUrgent 9s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes qRoutine{0%,15%,93%,100%{transform:translateY(0)}38%,73%{transform:translateY(22px)}}
+@keyframes qPriority{0%,15%,93%,100%{transform:translateY(0)}38%,73%{transform:translateY(22px)}}
+@keyframes qUrgent{0%,15%,93%,100%{transform:translateY(0)}38%,73%{transform:translateY(-44px)}}
+@media(prefers-reduced-motion:reduce){.rank-a,.rank-b,.queue-routine,.queue-priority{transform:translateY(22px)}.rank-c,.queue-urgent{transform:translateY(-44px)}}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.motion{display:none!important}.still{display:inline!important}.role{opacity:0!important;transform:none!important}.role.first{opacity:1!important}}
+</style>
+<rect width="288" height="288" rx="14" fill="var(--card)"/>
+<rect x=".5" y=".5" width="287" height="287" rx="14" class="line"/><text x="20" y="27" font-size="9" class="mono dim" >04 / APPLIED SYSTEM</text><text x="268" y="28" font-size="16" class="accent" text-anchor="end">↗</text><text x="20" y="58" font-size="21" class="" font-weight="500" letter-spacing="-.5">Nitivayu</text><text x="20" y="82" font-size="13" class="dim" >Multilingual civic grievances</text><text x="20" y="101" font-size="13" class="dim" >into accountable workflows.</text><g transform="translate(20 142)"><path d="M12 40H236" class="line"/><g class="stage" style="animation-delay:0.0s"><circle cx="14.0" cy="40" r="8" fill="var(--card)" stroke="var(--ac)" stroke-width="1.5"/><circle cx="14.0" cy="40" r="2" fill="var(--ac)"/></g><text x="14.0" y="70" font-size="9" class="mono dim" text-anchor="middle">intake</text><g class="stage" style="animation-delay:1.5s"><circle cx="87.33333333333333" cy="40" r="8" fill="var(--card)" stroke="var(--ac)" stroke-width="1.5"/><circle cx="87.33333333333333" cy="40" r="2" fill="var(--ac)"/></g><text x="87.33333333333333" y="70" font-size="9" class="mono dim" text-anchor="middle">triage</text><g class="stage" style="animation-delay:3.0s"><circle cx="160.66666666666666" cy="40" r="8" fill="var(--card)" stroke="var(--ac)" stroke-width="1.5"/><circle cx="160.66666666666666" cy="40" r="2" fill="var(--ac)"/></g><text x="160.66666666666666" y="70" font-size="9" class="mono dim" text-anchor="middle">route</text><g class="stage" style="animation-delay:4.5s"><circle cx="234.0" cy="40" r="8" fill="var(--card)" stroke="var(--ac)" stroke-width="1.5"/><circle cx="234.0" cy="40" r="2" fill="var(--ac)"/></g><text x="234.0" y="70" font-size="9" class="mono dim" text-anchor="middle">SLA</text><text x="248" y="95" font-size="8.5" class="mono dim" text-anchor="end">human review / durable state</text></g><text x="20" y="257" font-size="8.8" class="mono dim" >FASTAPI / TEMPORAL / POSTGRESQL · PGVECTOR /</text><text x="20" y="271" font-size="8.8" class="mono dim" >REDIS / REACT / DOCKER</text>
+</svg>
