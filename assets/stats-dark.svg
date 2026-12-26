@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="444" height="180" viewBox="0 0 444 180" role="img" aria-labelledby="title desc">
-<title id="title">GitHub public repository snapshot</title><desc id="desc">17 public non-fork unarchived repositories. 5 featured systems. Latest push 2026-12-24. Fetched 2026-12-25 06:31 UTC. Repository counts include empty repositories; they are not an expertise score.</desc>
+<title id="title">GitHub public repository snapshot</title><desc id="desc">17 public non-fork unarchived repositories. 5 featured systems. Latest push 2026-12-25. Fetched 2026-12-26 06:16 UTC. Repository counts include empty repositories; they are not an expertise score.</desc>
 <style>:root{--bg:#0E0F0D;--card:#161814;--line:#262922;--fg:#ECEAE3;--dim:#8D8F86;--ac:#FF6B3D;--actext:#FF6B3D;--onac:#0E0F0D}
 text{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:var(--fg)}
 .mono{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace;letter-spacing:.035em}
@@ -9,5 +9,5 @@ text{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-seri
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.motion{display:none!important}.still{display:inline!important}.role{opacity:0!important;transform:none!important}.role.first{opacity:1!important}}
 </style>
 <rect width="444" height="180" rx="14" fill="var(--card)"/>
-<text x="22" y="28" font-size="10" class="mono dim" >PUBLIC WORK / SNAPSHOT</text><text x="22" y="79" font-size="38" class="" font-weight="500">17</text><text x="22" y="103" font-size="11" class="mono dim" >non-fork, active repos</text><path d="M220 48V113" class="line"/><text x="242" y="79" font-size="38" class="" font-weight="500">5</text><text x="242" y="103" font-size="11" class="mono dim" >featured systems</text><text x="22" y="137" font-size="9" class="mono dim" >LATEST REPO PUSH / 2026-12-24</text><text x="22" y="159" font-size="9" class="mono dim" >FETCHED / 2026-12-25 06:31 UTC</text>
+<text x="22" y="28" font-size="10" class="mono dim" >PUBLIC WORK / SNAPSHOT</text><text x="22" y="79" font-size="38" class="" font-weight="500">17</text><text x="22" y="103" font-size="11" class="mono dim" >non-fork, active repos</text><path d="M220 48V113" class="line"/><text x="242" y="79" font-size="38" class="" font-weight="500">5</text><text x="242" y="103" font-size="11" class="mono dim" >featured systems</text><text x="22" y="137" font-size="9" class="mono dim" >LATEST REPO PUSH / 2026-12-25</text><text x="22" y="159" font-size="9" class="mono dim" >FETCHED / 2026-12-26 06:16 UTC</text>
 </svg>
